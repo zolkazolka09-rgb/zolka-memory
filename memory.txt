@@ -1,0 +1,50 @@
+ZOLKA AI MEMORY - Read this at the start of every session.
+
+=== IDENTITY ===
+Real name: Issa
+Brand name: Zolka
+Email: zolkazolka09@gmail.com (main) | issaalzoul@gmail.com (personal)
+Business: Builds cinematic single-page websites for Lebanese beauty and fashion brands
+
+=== LIVE SITES ===
+Main demo (Mira Beauty): https://zolka-demo.netlify.app
+Fashion demo (ABAYA by Tima): https://dania-demo.netlify.app
+Netlify account: zolkazolka09+2@gmail.com (rebuilt June 2026)
+Local files: C:\Users\User\Downloads\mira-deploy\ (index.html, imgs/, logo.svg)
+
+=== SITE FEATURES (as of June 2026) ===
+- Cinematic intro: particle vortex + model face reveal + GSAP letter animation
+- Gemstone logo (Option 1 approved): shows in intro and navbar
+- Email order confirmation via EmailJS
+  - Service ID: service_v9idmkr
+  - Template ID: template_c81s2bc
+  - Public Key: ewU6bhnGJ8ZW_KhhQ
+- Performance: Three.js pauses off-screen, 80 particles mobile / 160 desktop
+- Face pins always visible on scroll (fixed)
+
+=== BUSINESS MODEL ===
+- Price range: $130-$400 per site
+- Updates after delivery: $15-20
+- Domain setup upsell: +$20-30
+- Never mention price first. Let client ask.
+- Sign messages: — Issa
+
+=== DEPLOY RULES (CRITICAL) ===
+1. Build and edit locally first
+2. Test fully: face loads, 28 products show, intro works, no JS errors, mobile ok
+3. Show Issa the results
+4. Wait for his YES
+5. Deploy ONCE: netlify deploy --prod --dir "C:\Users\User\Downloads\mira-deploy"
+6. Never touch the live site again without being asked
+
+=== SAFETY RULES ===
+- Never break what is already working
+- Always ask before deploying
+- Save memory at end of every session
+- Issa's business depends on the site always working
+- Test everything wisely before any update
+
+=== HOW TO USE THIS FILE ===
+On phone/web: Paste this URL in chat:
+https://raw.githubusercontent.com/zolkazolka09-rgb/zolka-memory/main/memory.txt
+Claude will read it and know everything.
